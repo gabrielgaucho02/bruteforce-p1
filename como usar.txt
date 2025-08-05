@@ -1,0 +1,3 @@
+python dirbrute.py http://testphp.vulnweb.com (dominio) wordlist.txt (base) -t 20 -x .php,.html -i 404,403 (menos as portas)
+
+python dirbrute.py http://testphp.vulnweb.com wordlist.txt -t 20 -x .php,.html -i 404,403
